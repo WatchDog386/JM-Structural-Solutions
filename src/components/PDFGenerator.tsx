@@ -160,7 +160,7 @@ export const QuotePDF = ({ quote, extractedPlan, isClientExport = false, planIma
             <Text style={[styles.th, { width: '15%', textAlign: 'right' }]}>Rate</Text>
             <Text style={[styles.th, { width: '15%', textAlign: 'right' }]}>Total</Text>
           </View>
-          {extractedPlan.billOfQuantities.slice(0, 10).map((item) => (
+          {extractedPlan.billOfQuantities.map((item) => (
             <View style={styles.tr} key={item.id}>
               <Text style={[styles.td, { width: '10%' }]}>{item.code}</Text>
               <Text style={[styles.td, { width: '40%' }]}>{item.description}</Text>
